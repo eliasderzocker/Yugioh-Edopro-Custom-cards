@@ -1,0 +1,463 @@
+# Einzige Quelle für alle Kartendaten und -texte (YGOFabrica-Format).
+# Nach jeder Änderung: python3 tools/build.py
+
+[set.cursed]
+name = "Cursed"
+code = 0xf00
+
+[counter.curse]
+name = "Curse Counter"
+code = 0x201
+
+# ---------------------------------------------------------------- Token
+
+[[card]]
+id = 1000000001
+name = "Sukunas Cursed Finger"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect token"
+atk = 0
+def = 1000
+level = 2
+effect = '''
+Du kannst diese Karte als Kosten zerstören; wähle 1 anderes "Cursed" Monster, das du kontrollierst: Lege 1 Curse Counter auf dieses Monster, es erhält pro Curse Counter 500 ATK und DEF. Falls die Anzahl an Curse Countern auf diesem Monster mal 500 seine ursprüngliche ATK oder DEF übersteigt, wird es zerstört. (Bei Linkmonstern zählt nur die ATK.)
+'''
+strings = [
+    "Wähle 1 Cursed Monster, das den Finger isst.",
+]
+
+# ---------------------------------------------------------------- Main Deck: Monster
+
+[[card]]
+id = 1000000002
+name = "Yuji Itadori, Sukuna's Vessel"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 1800
+def = 1400
+level = 4
+effect = '''
+Diese Karte wird nicht zerstört, selbst wenn die Anzahl an Curse Countern auf dieser Karte mal 500 ihre ursprüngliche ATK oder DEF übersteigt. Wenn diese Karte als Normal- oder Spezialbeschwörung beschworen wird, kannst du 1 "Cursed" Monster von deinem Deck auf den Friedhof legen. Du kannst 500 LP zahlen; beschwöre für jedes "Cursed" Monster auf deiner Spielfeldseite 1 "Sukunas Cursed Finger" Token als Spezialbeschwörung. Du kannst jeden Effekt von "Yuji Itadori, Sukuna's Vessel" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Cursed Monster vom Deck auf den Friedhof legen",
+    "Sukunas Cursed Finger Tokens beschwören",
+]
+
+[[card]]
+id = 1000000005
+name = "Megumi, Tamer of Shadows"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 1600
+def = 1100
+level = 4
+effect = '''
+Wenn diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst 1 "Cursed" Karte von deinem Deck auf den Friedhof legen. Während deiner Main Phase: Du kannst 1 "Cursed Shikigami" als Spezialbeschwörung von deinem Deck oder deiner Hand beschwören.
+'''
+strings = [
+    "1 Cursed Karte vom Deck auf den Friedhof legen",
+    "1 Cursed Shikigami beschwören",
+]
+
+[[card]]
+id = 1000000006
+name = "Nobara, the Nail Sorceress"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 1800
+def = 1200
+level = 4
+effect = '''
+Wenn diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst 1 "Cursed" Monster von deinem Deck auf den Friedhof legen. Einmal pro Spielzug, während deiner Main Phase: Du kannst 1 "Cursed" Karte von deiner Hand abwerfen; dein Gegner legt 1 Karte seiner Wahl von seiner Hand auf den Friedhof. Du kannst jeden Effekt von "Nobara, the Nail Sorceress" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Cursed Monster vom Deck auf den Friedhof legen",
+    "Dein Gegner legt 1 Handkarte auf den Friedhof",
+]
+
+[[card]]
+id = 1000000007
+name = "Cursed Shikigami"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster normal"
+atk = 1000
+def = 0
+level = 2
+flavor-text = '''
+Anscheinend gibt es mehr als einen
+'''
+
+[[card]]
+id = 1000000008
+name = "Mahito the Human Cursed Spirit"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 2100
+def = 1900
+level = 5
+effect = '''
+Wenn diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 Monster auf dem Spielfeld wählen; ändere seine Kampfposition und reduziere seine Grund-ATK oder -DEF (wähle 1) um 1000. Falls diese Karte in deinem Friedhof liegt: Du kannst sie verbannen und 1 "Cursed" Monster von deinem Deck auf den Friedhof legen. Du kannst jeden Effekt von "Mahito the Human Cursed Spirit" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "Kampfposition ändern und ATK oder DEF um 1000 senken",
+    "Verbannen: 1 Cursed Monster vom Deck auf den Friedhof legen",
+    "Grund-ATK um 1000 reduzieren",
+    "Grund-DEF um 1000 reduzieren",
+]
+
+[[card]]
+id = 1000000009
+name = "Jogo the Lava Cursed Spirit"
+attribute = "fire"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 2300
+def = 1400
+level = 5
+effect = '''
+Wenn diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 Karte auf dem Spielfeld wählen; zerstöre sie, und falls du dies tust, füge deinem Gegner 500 Schaden zu. Falls sich diese Karte in deinem Friedhof befindet: Du kannst sie verbannen; füge deiner Hand 1 "Cursed" Monster von deinem Deck hinzu. Du kannst jeden Effekt von "Jogo the Lava Cursed Spirit" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Karte zerstören und 500 Schaden zufügen",
+    "Verbannen: 1 Cursed Monster vom Deck auf die Hand nehmen",
+]
+
+[[card]]
+id = 1000000010
+name = "Dagon the Sea Cursed Spirit"
+attribute = "water"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 1600
+def = 1200
+level = 5
+effect = '''
+Wenn diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 "Cursed" Monster, das verbannt ist oder sich in deinem Friedhof befindet, deiner Hand hinzufügen. Du kannst diese Karte von deinem Friedhof verbannen; beschwöre 1 "Cursed" Monster als Spezialbeschwörung von deiner Hand. Du kannst jeden Effekt von "Dagon the Sea Cursed Spirit" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 verbanntes Cursed Monster oder 1 aus dem Friedhof auf die Hand nehmen",
+    "Verbannen: 1 Cursed Monster von der Hand beschwören",
+]
+
+[[card]]
+id = 1000000011
+name = "Hanami the Forest Cursed Spirit"
+attribute = "earth"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 2200
+def = 1800
+level = 6
+effect = '''
+Wenn diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 "Cursed" Monster von deinem Friedhof oder das verbannt ist, als Spezialbeschwörung in die Verteidigungsposition beschwören. Falls diese Karte in deinem Friedhof liegt: Du kannst diese Karte verbannen; füge deiner Hand 1 "Cursed" Zauber- oder Fallenkarte von deinem Deck hinzu. Du kannst jeden Effekt von "Hanami the Forest Cursed Spirit" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Cursed Monster in Verteidigungsposition beschwören",
+    "Verbannen: 1 Cursed Zauber/Falle vom Deck auf die Hand nehmen",
+]
+
+[[card]]
+id = 1000000012
+name = "Inumaki, the Cursed Voice"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 2000
+def = 1000
+level = 5
+effect = '''
+Während deiner Main Phase kannst du 1 der folgenden Effekte aktivieren:
+● Zerstöre 1 Monster auf dem Spielfeld; du erhältst Schaden in Höhe der ATK des zerstörten Monsters.
+● Wähle 1 Monster auf der Spielfeldseite deines Gegners und auf deiner Spielfeldseite und ändere ihre Kampfpositionen.
+'''
+strings = [
+    "1 Monster zerstören und Schaden in Höhe seiner ATK erhalten",
+    "Kampfpositionen von je 1 Monster auf beiden Seiten ändern",
+]
+
+# ---------------------------------------------------------------- Extra Deck
+
+[[card]]
+id = 1000000013
+name = "Sukuna the King of Curses"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect fusion"
+atk = 2800
+def = 2500
+level = 9
+effect = '''
+"Yuji Itadori, Sukuna's Vessel" + 2 "Sukunas Cursed Finger"
+Wenn diese Karte als Spezialbeschwörung beschworen wird, kannst du 1 "Cursed" Monster wählen, das verbannt ist oder sich in deinem Friedhof befindet; beschwöre es als Spezialbeschwörung.
+(Schnelleffekt): Einmal pro Spielzug kannst du 1 "Cursed" Monster von deiner Hand auf den Friedhof legen; diese Karte erhält bis zur End Phase ATK in Höhe der ATK jenes Monsters.
+'''
+strings = [
+    "1 verbanntes Cursed Monster oder 1 aus dem Friedhof beschwören",
+    "ATK in Höhe der ATK eines Cursed Monsters aus der Hand erhalten",
+]
+
+[[card]]
+id = 1000000014
+name = "Suguru, Master of Curses"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect xyz"
+atk = 2500
+def = 2000
+rank = 5
+effect = '''
+2+ "Cursed" Monster der Stufe 5
+Während des Spielzugs eines beliebigen Spielers kannst du 1 Material von dieser Karte abhängen; aktiviere 1 "Cursed" Fallenkarte, die ihre Aktivierungsbedingungen erfüllt, von deinem Deck. Du kannst diesen Effekt von "Suguru, Master of Curses" nur einmal pro Spielzug verwenden. Falls diese Karte das Spielfeld verlassen würde, kannst du stattdessen 1 Material abhängen.
+'''
+strings = [
+    "1 Cursed Falle vom Deck aktivieren",
+    "1 Cursed Konterfalle vom Deck als Antwort aktivieren",
+    "Wähle 1 Cursed Falle, die aktiviert werden soll.",
+]
+
+[[card]]
+id = 1000000015
+name = "Okkotsu, the Vengeful Spirit Master"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect xyz"
+atk = 2200
+def = 1800
+rank = 4
+effect = '''
+2 "Cursed" Monster der Stufe 4
+Du kannst 2 Materialien von dieser Karte abhängen; beschwöre 1 "Rika the Vengeance Curse" als Spezialbeschwörung von deinem Extra Deck in die Angriffsposition. Solange diese Karte offen auf dem Spielfeld liegt, kann "Rika the Vengeance Curse" nicht durch Karteneffekte zerstört werden. Falls diese Karte zerstört wird: Du kannst 1 "Cursed" Monster von deinem Friedhof als Spezialbeschwörung beschwören.
+'''
+strings = [
+    "Rika the Vengeance Curse beschwören",
+    "1 Cursed Monster vom Friedhof beschwören",
+]
+
+[[card]]
+id = 1000000016
+name = "Rika the Vengeance Curse"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect xyz"
+atk = 2500
+def = 2000
+rank = 6
+effect = '''
+Diese Karte kann nur als Spezialbeschwörung durch den Effekt von "Okkotsu, the Vengeful Spirit Master" beschworen werden. Solange diese Karte offen auf dem Spielfeld liegt, kann "Okkotsu, the Vengeful Spirit Master" nicht durch Kampf zerstört werden. Falls diese Karte durch Kampf zerstört wird: Du kannst 1 "Cursed" Karte in deinem Friedhof wählen; füge sie deiner Hand hinzu.
+'''
+strings = [
+    "1 Cursed Karte vom Friedhof auf die Hand nehmen",
+]
+
+[[card]]
+id = 1000000017
+name = "Nanami, the Cursed Mentor"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect link"
+atk = 2100
+link-rating = 2
+link-arrows = "bottom-left bottom-right"
+effect = '''
+2 "Cursed" Monster
+Wenn diese Karte als Linkbeschwörung beschworen wird: Du kannst 1 "Cursed" Monster von deinem Deck auf den Friedhof legen und wähle 1 Zauber-/Fallenkarte auf dem Spielfeld; zerstöre sie. Wenn ein oder mehr "Cursed" Monster, die du kontrollierst, durch Kampf oder Karteneffekte zerstört würden, solange sich diese Karte in deinem Friedhof befindet, kannst du sie verbannen und verhindern, dass diese Monster zerstört werden. Du kannst jeden Effekt von "Nanami, the Cursed Mentor" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Cursed Monster ablegen und 1 Zauber/Falle zerstören",
+]
+
+[[card]]
+id = 1000000018
+name = "Todo, the Unstoppable Powerhouse"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect link"
+atk = 1800
+link-rating = 2
+link-arrows = "left right"
+effect = '''
+2 "Cursed" Monster
+Während deiner Main Phase kannst du 1 der folgenden Effekte aktivieren:
+● Lege 1 "Cursed" Monster, das du kontrollierst, ins Deck zurück; beschwöre 1 "Cursed" Monster als Spezialbeschwörung von deinem Deck.
+● Lege 1 "Cursed" Monster von deiner Hand ins Deck zurück; füge deiner Hand 1 "Cursed" Monster von deinem Deck hinzu.
+Du kannst nur 1 Effekt von "Todo, the Unstoppable Powerhouse" pro Spielzug und nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "Monster vom Feld zurücklegen und 1 vom Deck beschwören",
+    "Monster von der Hand zurücklegen und 1 vom Deck auf die Hand nehmen",
+]
+
+[[card]]
+id = 1000000019
+name = "Satoru Gojo, The Strongest"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect link"
+atk = 3000
+link-rating = 4
+link-arrows = "top left right bottom"
+effect = '''
+3+ "Cursed" Monster
+Diese Karte wird von Monstereffekten nicht beeinflusst.
+(Schnelleffekt): Einmal pro Spielzug, wenn der Effekt einer "Cursed" Zauber- oder Fallenkarte aktiviert wird, kannst du 1 Karte auf dem Spielfeld wählen und verbanne sie.
+Wenn diese Karte deinem Gegner Kampfschaden zufügt, kannst du 1 "Cursed" Monster, ausser "Satoru Gojo, The Strongest", als Spezialbeschwörung von deinem Friedhof beschwören.
+'''
+strings = [
+    "1 Karte auf dem Spielfeld verbannen",
+    "1 Cursed Monster vom Friedhof beschwören",
+]
+
+# ---------------------------------------------------------------- Zauber
+
+[[card]]
+id = 1000000004
+name = "Cursed Burial"
+set = "cursed"
+type = "spell quickplay"
+effect = '''
+① Lege 1 "Cursed" Monster von deinem Deck auf den Friedhof; falls du dies tust, kannst du 1 Curse Counter auf 1 "Cursed" Monster legen, das du kontrollierst.
+② Du kannst diese Karte aus deinem Friedhof verbannen: Entferne alle Curse Counter von 1 "Cursed" Monster, das du kontrollierst, und beschwöre 1 "Cursed" Monster, dessen ursprüngliche ATK und DEF beide gleich oder niedriger sind als die entfernte Anzahl × 500, von deinem Friedhof als Spezialbeschwörung.
+Du kannst jeden Effekt von "Cursed Burial" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Cursed Monster vom Deck auf den Friedhof legen",
+    "Curse Counter entfernen und 1 Cursed Monster vom Friedhof beschwören",
+    "Möchtest du einen Curse Counter auf ein Cursed Monster legen, das du kontrollierst?",
+    "Wähle 1 Cursed Monster, dessen Curse Counter entfernt werden.",
+]
+
+[[card]]
+id = 1000000020
+name = "Jujutsu Cursed Energy"
+set = "cursed"
+type = "spell quickplay"
+effect = '''
+Wirf 1 Karte ab; wähle 1 Zauber-/Fallenkarte auf dem Spielfeld und zerstöre sie. Falls die abgeworfene Karte eine "Cursed" Karte war, kannst du zusätzlich 1 weitere Zauber-/Fallenkarte auf dem Spielfeld wählen und zerstören.
+'''
+
+[[card]]
+id = 1000000021
+name = "Reverse Cursed Technique"
+set = "cursed"
+type = "spell"
+effect = '''
+Du kannst diese Karte nur aktivieren, solange du ein "Cursed" Monster kontrollierst.
+● Wähle 1 Monster in deinem Friedhof; beschwöre es als Spezialbeschwörung.
+Du kannst den Effekt von "Reverse Cursed Technique" nur einmal pro Spielzug aktivieren.
+'''
+
+[[card]]
+id = 1000000022
+name = "Cursed Tool"
+set = "cursed"
+type = "spell equip"
+effect = '''
+Rüste nur ein "Cursed" Monster mit dieser Karte aus. Das ausgerüstete Monster erhält 600 ATK. Falls das ausgerüstete Monster ein Monster deines Gegners durch Kampf zerstört: Du kannst 1 Karte ziehen.
+'''
+strings = [
+    "1 Karte ziehen",
+]
+
+[[card]]
+id = 1000000023
+name = "Cursed Sealing"
+set = "cursed"
+type = "spell continuous"
+effect = '''
+"Cursed" Monster können nicht durch Karteneffekte verbannt werden, ausser durch ihre eigenen Effekte. Einmal pro Spielzug: Du kannst bis zu 3 "Cursed" Karten, die verbannt sind oder sich in deinem Friedhof befinden, wählen; mische sie ins Deck, dann ziehe 1 Karte. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst 1 "Cursed" Monster von deinem Deck deiner Hand hinzufügen.
+'''
+strings = [
+    "Bis zu 3 Cursed Karten ins Deck mischen und 1 Karte ziehen",
+    "1 Cursed Monster vom Deck auf die Hand nehmen",
+]
+
+[[card]]
+id = 1000000024
+name = "Cursed World"
+set = "cursed"
+type = "spell field"
+effect = '''
+Alle "Cursed" Monster, die du kontrollierst, erhalten 100 ATK und DEF für jede verbannte "Cursed" Karte. Während deiner Main Phase kannst du 1 Karte abwerfen; beschwöre 1 "Cursed" Monster der Stufe 4 oder niedriger, das verbannt ist oder sich in deinem Friedhof befindet, als Spezialbeschwörung. Du kannst diesen Effekt von "Cursed World" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "1 Cursed Monster der Stufe 4 oder niedriger beschwören",
+]
+
+[[card]]
+id = 1000000025
+name = "Domain Expansion"
+type = "spell field"
+effect = '''
+Alle "Cursed" Monster auf dem Spielfeld erhalten 500 ATK und DEF. Einmal pro Spielzug, wenn ein "Cursed" Monster, das du kontrollierst, ein Monster deines Gegners durch Kampf zerstört: Füge deinem Gegner 500 Schaden zu.
+'''
+strings = [
+    "Deinem Gegner 500 Schaden zufügen",
+]
+
+# ---------------------------------------------------------------- Fallen
+
+[[card]]
+id = 1000000003
+name = "Cursed Binding Vow"
+set = "cursed"
+type = "trap equip"
+effect = '''
+Rüste 1 beliebiges Monster auf dem Spielfeld mit dieser Karte aus. Solange das Monster mit dieser Karte ausgerüstet ist, werden seine Effekte annulliert. Falls du ein "Cursed" Monster kontrollierst, kannst du diese Karte in dem Spielzug aktivieren, in dem sie gesetzt wurde.
+'''
+strings = [
+    "Wähle 1 Monster, das mit dieser Karte ausgerüstet werden soll.",
+]
+
+[[card]]
+id = 1000000026
+name = "Cursed Punishment"
+set = "cursed"
+type = "trap counter"
+effect = '''
+Wenn dein Gegner eine Fallenkarte oder den Effekt eines Monsters aktiviert: Annulliere die Aktivierung, und falls du ein "Cursed" Monster kontrollierst, zerstöre zusätzlich jene Karte. Du kannst den Effekt von "Cursed Punishment" nur einmal pro Spielzug aktivieren.
+'''
+
+[[card]]
+id = 1000000027
+name = "Cursed Spirits Rebirth"
+set = "cursed"
+type = "trap"
+effect = '''
+Beschwöre diese Karte als Spezialbeschwörung in die Monsterzone als Normales Monster (Cursed/DARK/Stufe 4/ATK 1000/DEF 1000). Du kannst den Effekt von "Cursed Spirits Rebirth" nur einmal pro Spielzug verwenden. Falls diese Karte als Monster auf dem Spielfeld liegt und durch Kampf oder einen Karteneffekt zerstört wird: Du kannst 1 "Cursed" Monster von deinem Friedhof wählen; füge es deiner Hand hinzu.
+'''
+strings = [
+    "Als Normales Monster beschwören",
+    "1 Cursed Monster vom Friedhof auf die Hand nehmen",
+]
+
+[[card]]
+id = 1000000028
+name = "Vengeance of the Spirits"
+type = "trap"
+effect = '''
+Wenn dein Gegner eine Karte oder einen Effekt aktiviert, der 1 oder mehr Karten von seinem Deck seiner Hand hinzufügt: Zeige 1 "Cursed" Monster in deiner Hand vor; kein Spieler kann bis zur End Phase Zauberkarten aktivieren.
+'''

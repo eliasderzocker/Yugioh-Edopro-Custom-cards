@@ -1,0 +1,1 @@
+Rüste 1 beliebiges Monster auf dem Spielfeld mit dieser Karte aus. Solange das Monster mit dieser Karte ausgerüstet ist, werden seine Effekte annulliert. Falls du ein Cursed Monster kontrollierst, kannst du diese Karte in dem Spielzug aktivieren, in dem sie gesetzt wurde.

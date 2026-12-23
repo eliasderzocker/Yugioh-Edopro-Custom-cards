@@ -1,0 +1,3 @@
+① Lege 1 "Cursed" Monster von deinem Deck auf den Friedhof; falls du dies tust, kannst du 1 Curse Counter auf 1 Cursed Monster legen, das du kontrollierst.
+② Du kannst diese Karte aus deinem Friedhof verbannen: Entferne alle Curse Counter von 1 Cursed Monster, das du kontrollierst, und beschwöre 1 "Cursed" Monster, dessen ursprüngliche ATK und DEF beide gleich oder niedriger sind als die entfernte Anzahl × 500, von deinem Friedhof als Spezialbeschwörung.
+Du kannst jeden Effekt von "Cursed Burial" nur einmal pro Spielzug verwenden.
