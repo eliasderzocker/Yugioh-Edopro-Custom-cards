@@ -1,0 +1,3 @@
+Die Cursed Finger sind jetzt Spielmarken
+
+Du kannst diese Karte als Kosten zerstören; wähle 1 Cursed Monster das du kontrollierst: Lege 1 Curse Counter auf dieses Monster, es erhält pro Curse Counter 500 ATK und DEF. Falls die Anzahl an Curse Countern auf diesem Monster mal 500 seiner ursprüngliche ATK oder DEF übersteigt, wird es zerstört.

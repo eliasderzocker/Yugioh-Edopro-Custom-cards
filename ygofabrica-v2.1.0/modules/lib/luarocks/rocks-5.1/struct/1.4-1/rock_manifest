@@ -1,0 +1,6 @@
+rock_manifest = {
+   lib = {
+      ["struct.dll"] = "d1710201c835cb9f3938e10390d940fc"
+   },
+   ["struct-1.4-1.rockspec"] = "d2a2db5998ed26f41d539a4d776611c7"
+}

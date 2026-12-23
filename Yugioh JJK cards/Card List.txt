@@ -1,0 +1,62 @@
+Yuji, Cursed Sorcerer --> Yuji Itadori				Finished überarbeitet
+Mahito the Human Cursed Spirit					Finished überarbeitet
+Jogo the Lava Cursed Spirit					Finished überarbeitet
+Sukunas Cursed Finger						Finished überarbeitet
+Sukuna the King of Curses					Finished überarbeitet
+Megumi, Cursed Sorcerer --> Megumi Fushiguro			Finished überarbeitet
+Jujutsu Cursed Energy						Finished überarbeitet
+Cursed Binding Vow						Finished überarbeitet
+Cursed Punishment						Finished überarbeitet
+Dagon the Sea Cursed Spirit					Finished überarbeitet
+Cursed Shikigami						Finished überarbeitet
+Geto the Cursed Sorcerer --> Suguru Geto			Finished überarbeitet
+Vengeance of the Spirts						Finished überarbeitet
+Cursed Spirits Rebirth						Finished überarbeitet
+Cursed World							Finished überarbeitet
+Hanami the Forest Cursed Spirit					Finished 2100 ATK (muss noch) überarbeitet
+Domain Expansion						Finished überarbeitet
+Todo, Cursed Sorcerer --> Aoi Todo				Finished überarbeitet
+Nobara, Cursed Sorceress					Finished überarbeitet
+Rika the Vengeance Curse					Finished überarbeitet
+Okkotsu, Cursed Sorcerer --> Yuta Okkotsu			Finished überarbeitet
+Nanami, Cursed Mentor --> Keto Nanami				Finished überarbeitet
+Cursed Burial							Finished überarbeitet
+Cursed Sealing							Finished überarbeitet
+Gojo, Cursed Master						überarbeitet Full Art fehlt noch
+Toge Inumaki							Finished überarbeitet
+Reverse Cursed Technique					Finished überarbeitet
+Cursed Tool/ Equip Spell					Finished überarbeitet
+
+
+Notes:
+
+
+Bilder überarbeiten (
+https://www.reddit.com/r/JuJutsuKaisen/comments/m0e3ll/artwork_from_the_jujutsu_kaisen_x_shironeko/?tl=de
+https://www.reddit.com/r/JuJutsuKaisen/comments/o09bvm/hd_artwork_from_the_upcoming_jujutsu_kaisen/)
+Gojo Fullart (und auch noch bei anderen
+Alle Effekte und Namen nochmals überarbeiten
+Doppel S überall umschreiben
+Namen von allen Karten nochmals überarbeiten (ev auch mit Aliases)
+Annzahl Mosnters zum summonen anpassen
+Nach / Abstand
+
+
+
+Erledigt:
+
+Type anpassen (jujutsu sorcerer anpassen (zu Cursed))
+Schauen ob überall Effekt stat effect steht (Bei Zauber und Fallenkarten auch)
+Spellcard zu Zauberkarte und Allgemein auf Deutsche übersetzugnen Achten
+Trap Card und so auch auf Deutsch übersetzen
+Spell Icon überprüfen
+Domain Expansion Field Spell
+Sukuna English hat falsche Übersetzung (von hand auf Friedhof)
+Bei Normal Karten die Anführungszeichen weg
+SCK und Serial Number anpassen (SCK = 0HI0, Serial Number = 10211021201921111919514/ Jujutsu Kaisen to number)
+Typing und Level Überprüfung und schauen ob Cursed/Effect etc.
+Linkpfeile überprüfen
+Spell Typ (Rechts oben) überprüfen
+„" zu ""
+Cursed-Monstr/Cursed-Karte überprüfen (- weg)
+Im Effekt schauen ob die Nämend er Karten richtig sind

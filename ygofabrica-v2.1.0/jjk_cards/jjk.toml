@@ -1,0 +1,72 @@
+[set.cursed]
+name = "Cursed"
+code = 0xf00
+
+[counter.curse]
+name = "Curse Counter"
+code = 0x201
+
+[[card]]
+id = 1000000001
+name = "Sukunas Cursed Finger"
+attribute = "dark"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect token"
+atk = 0
+def = 1000
+level = 2
+effect = '''
+Du kannst diese Karte als Kosten zerstören; wähle 1 Cursed Monster das du kontrollierst: Lege 1 Curse Counter auf dieses Monster, es erhält pro Curse Counter 500 ATK und DEF. Falls die Anzahl an Curse Countern auf diesem Monster mal 500 seiner ursprüngliche ATK oder DEF übersteigt, wird es zerstört.
+'''
+strings = [
+    "Wähle 1 Cursed Monster, das den Finger isst.",
+]
+flavor-text='''
+Ein Relikt des legendären King of Curses, Sukuna, erfüllt von unheilvoller Energie. Wer wagt, ihn zu verschlingen, dem droht der Untergang.
+'''
+
+[[card]]
+id = 1000000002
+name = "Yuji Itadori, Sukuna's Vessel"
+attribute = "light"
+race = "spellcaster"
+set = "cursed"
+type = "monster effect"
+atk = 1800
+def = 1400
+level = 4
+effect = '''
+Wenn diese Karte als Normal- oder Spezialbeschwörung beschworen wird, kannst du 1 Cursed Monster von deinem Deck auf den Friedhof legen. Du kannst 500 LP zahlen; beschwöre für jedes Cursed Monster auf deiner Spielfeldseite 1 Sukunas Cursed Finger Token als Spezialbeschwörung. Du kannst jeden Effekt von Yuji Itadori, Sukuna's Vessel nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "Wähle ein Cursed Monster welches auf den Friedhof gesendet wird.",
+    "Bestätige die Beschwörung der Sukunas Cursed Finger Tokens.",
+]
+
+[[card]]
+id = 1000000003
+name = "Cursed Binding Vow"
+type = "trap equip"
+effect = '''
+Rüste 1 beliebiges Monster auf dem Spielfeld mit dieser Karte aus. Solange das Monster mit dieser Karte ausgerüstet ist, werden seine Effekte annulliert. Falls du ein Cursed Monster kontrollierst, kannst du diese Karte in dem Spielzug aktivieren, in dem sie gesetzt wurde.
+'''
+strings = [
+    "Wähle 1 Monster, das mit dieser Karte ausgerüstet werden soll.",
+]
+
+[[card]]
+id = 1000000004
+name = "Cursed Burial"
+set = "cursed"
+type = "spell quickplay"
+effect = '''
+① Lege 1 "Cursed" Monster von deinem Deck auf den Friedhof; falls du dies tust, kannst du 1 Curse Counter auf 1 Cursed Monster legen, das du kontrollierst.
+② Du kannst diese Karte aus deinem Friedhof verbannen: Entferne alle Curse Counter von 1 Cursed Monster, das du kontrollierst, und beschwöre 1 "Cursed" Monster, dessen ursprüngliche ATK und DEF beide gleich oder niedriger sind als die entfernte Anzahl × 500, von deinem Friedhof als Spezialbeschwörung.
+Du kannst jeden Effekt von "Cursed Burial" nur einmal pro Spielzug verwenden.
+'''
+strings = [
+    "Wähle 1 Cursed Monster, das auf den Friedhof gelegt wird.",
+    "Wähle 1 Cursed Monster, dessen Curse Counter für die Spezialbeschwörung entfernt werden.",
+    "Möchtest du einen Curse Counter auf ein Cursed Monster legen, das du kontrollierst?",
+]

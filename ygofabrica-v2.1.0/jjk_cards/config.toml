@@ -1,0 +1,22 @@
+# Use this to define local configurations for your project.
+# Any configuration defined here will override its global counterpart.
+# Global configurations are located in `C:\Users\elias\AppData\Roaming\YGOFabrica\config.toml`.
+
+[gamedir.main]
+path = '''C:\ProjectIgnis'''
+default = true
+
+[expansion.jjk_cards]
+default = true
+recipe = ["jjk.toml"]
+
+[picset.regular]
+mode = 'proxy'
+ext = 'png'
+artsize = 'cover'
+year = 2026
+author = "Elias"
+default = true
+field = true
+locale = 'en'
+

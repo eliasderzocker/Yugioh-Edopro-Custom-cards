@@ -1,0 +1,9 @@
+rock_manifest = {
+   doc = {
+      README = "b1e46d1ae03dfac492c2ce48d451a8da"
+   },
+   lib = {
+      ["zlib.dll"] = "8372ca11645477c00460cd4b9ba61535"
+   },
+   ["lua-zlib-1.2-2.rockspec"] = "73f19cedfc55630fa66a7486f9aaca86"
+}
