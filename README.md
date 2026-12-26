@@ -2,7 +2,44 @@
 
 28 eigene Karten rund um das Thema "Cursed", inklusive Scripts, Bildern und Startdeck.
 
-## Installieren
+## Automatisch aktualisieren (empfohlen)
+
+EDOPro holt sich die Karten damit bei jedem Start selbst von hier. Das macht ihr **beide** einmal:
+
+1. EDOPro schliessen.
+2. Im EDOPro-Ordner (`C:\ProjectIgnis`) die Datei `config\user_configs.json` öffnen oder neu anlegen. Achtung: Sie darf
+   nicht `user_configs.json.txt` heissen. Inhalt:
+
+   ```json
+   {
+     "repos": [
+       {
+         "url": "https://github.com/eliasderzocker/Yugioh-Edopro-Custom-cards",
+         "repo_name": "JJK Custom Cards",
+         "repo_path": "./repositories/jjk-cards",
+         "data_path": "expansions",
+         "script_path": "expansions/script",
+         "pics_path": "expansions/pics",
+         "should_update": true,
+         "should_read": true
+       }
+     ]
+   }
+   ```
+
+   Gibt es die Datei schon mit eigenen `repos`, nur den inneren Block in die Liste einfügen.
+3. EDOPro starten und warten, bis das Repo geladen ist. Der erste Download ist gross, danach kommen nur noch Änderungen.
+4. Nach einem Update vor dem Duell beide EDOPro neu starten, damit ihr dieselbe Version habt.
+
+Falls ihr vorher das ZIP installiert habt: `expansions\jjk_cards.cdb`, `expansions\script\jjk_utility.lua` und
+`c1000000001.lua` bis `c1000000028.lua` im selben Ordner löschen, damit keine alten Kopien herumliegen.
+
+Zwei Dinge kommen nicht automatisch mit, sie müssen einmal von Hand kopiert werden:
+
+- das Startdeck: `repositories\jjk-cards\deck\JJK.ydk` nach `deck\`
+- die Hintergründe der Feldzauber (nur Optik): `repositories\jjk-cards\expansions\pics\field\` nach `expansions\pics\field\`
+
+## Von Hand installieren
 
 Ihr müsst **beide** dieselbe Version installieren.
 
@@ -38,7 +75,8 @@ Alte Designversionen und die Programme (DataEditorX, Datacorn, YGOFabrica) liege
 
 1. Text oder Werte in `src/jjk.toml` ändern, den Effekt in `expansions/script/c<ID>.lua`.
 2. `python3 tools/build.py` ausführen (Python 3.11 oder neuer).
-3. Das neue `jjk_cards.zip` an beide verteilen.
+3. Auf `main` pushen. Mit dem automatischen Update kommt es beim nächsten Start an, sonst `jjk_cards.zip` neu verteilen.
+   Unfertiges gehört auf `develop`, das lädt EDOPro nicht.
 
 Gemeinsame Funktionen, zum Beispiel für die Curse Counter, stehen in `expansions/script/jjk_utility.lua`.
 
